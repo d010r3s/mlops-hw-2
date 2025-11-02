@@ -1,0 +1,11 @@
+pandas==2.2.2
+numpy==1.26.4
+pyarrow==16.1.0
+matplotlib==3.9.0
+joblib
+catboost
+kafka-python
+psycopg2-binary
+flask
+plotly
+
